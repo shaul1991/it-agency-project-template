@@ -3,9 +3,7 @@
  */
 
 // API 응답 래퍼 타입
-export type ApiResponse<T> =
-  | { success: true; data: T }
-  | { success: false; error: string };
+export type ApiResponse<T> = { success: true; data: T } | { success: false; error: string };
 
 // 페이지네이션 타입
 export interface PaginationParams {

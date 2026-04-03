@@ -1,15 +1,17 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import { Header } from "@/components/layout/header";
+import { Footer } from "@/components/layout/footer";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: {
-    default: "IT Agency Project",
-    template: "%s | IT Agency Project",
+    default: "Shaul | IT Tech Agency",
+    template: "%s | Shaul",
   },
-  description: "IT 테크 에이전시 프로젝트",
+  description: "혁신적인 기술 솔루션으로 비즈니스 성장을 돕는 IT 테크 에이전시",
 };
 
 export default function RootLayout({
@@ -19,7 +21,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ko">
-      <body className={inter.className}>{children}</body>
+      <body className={`${inter.className} flex min-h-screen flex-col`}>
+        <Header />
+        <main className="flex-1">{children}</main>
+        <Footer />
+      </body>
     </html>
   );
 }
