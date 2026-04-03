@@ -6,12 +6,7 @@ import { usePathname } from "next/navigation";
 import { Menu } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { NAV_ITEMS } from "@/components/layout/nav-menu";
-import {
-  Sheet,
-  SheetContent,
-  SheetTrigger,
-  SheetTitle,
-} from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
 
 // Sticky 헤더 컴포넌트 - 스크롤 시 배경 blur 효과 적용
@@ -64,12 +59,7 @@ export function Header() {
         {/* 모바일 햄버거 메뉴 */}
         <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
           <SheetTrigger asChild>
-            <Button
-              variant="ghost"
-              size="icon"
-              className="md:hidden"
-              aria-label="메뉴 열기"
-            >
+            <Button variant="ghost" size="icon" className="md:hidden" aria-label="메뉴 열기">
               <Menu className="h-5 w-5" />
             </Button>
           </SheetTrigger>

@@ -15,12 +15,7 @@ export function CtaSection() {
             프로젝트에 대해 이야기해 보세요. 최적의 솔루션을 함께 찾겠습니다.
           </p>
           <div className="mt-10">
-            <Button
-              asChild
-              size="lg"
-              variant="secondary"
-              className="font-semibold"
-            >
+            <Button asChild size="lg" variant="secondary" className="font-semibold">
               <Link href="/contact">
                 무료 상담 신청
                 <ArrowRight className="ml-2 h-4 w-4" />

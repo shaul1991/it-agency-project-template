@@ -21,9 +21,7 @@ export function Footer() {
 
           {/* 빠른 링크 */}
           <div className="space-y-3">
-            <h4 className="text-sm font-semibold text-foreground">
-              빠른 링크
-            </h4>
+            <h4 className="text-sm font-semibold text-foreground">빠른 링크</h4>
             <nav className="flex flex-col gap-2">
               {NAV_ITEMS.map((item) => (
                 <Link
@@ -60,9 +58,7 @@ export function Footer() {
 
           {/* SNS 링크 */}
           <div className="space-y-3">
-            <h4 className="text-sm font-semibold text-foreground">
-              소셜 미디어
-            </h4>
+            <h4 className="text-sm font-semibold text-foreground">소셜 미디어</h4>
             <div className="flex gap-3">
               <a
                 href="https://github.com/shaul1991"

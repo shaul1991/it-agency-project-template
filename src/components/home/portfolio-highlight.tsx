@@ -22,25 +22,13 @@ export function PortfolioHighlight() {
 
         <div className="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {PROJECTS.map((project) => (
-            <Card
-              key={project.title}
-              className="overflow-hidden transition-shadow hover:shadow-md"
-            >
+            <Card key={project.title} className="overflow-hidden transition-shadow hover:shadow-md">
               <div className="relative aspect-video w-full bg-muted">
-                <Image
-                  src={project.imageUrl}
-                  alt={project.title}
-                  fill
-                  className="object-cover"
-                />
+                <Image src={project.imageUrl} alt={project.title} fill className="object-cover" />
               </div>
               <CardContent className="p-6">
-                <h3 className="text-lg font-semibold text-foreground">
-                  {project.title}
-                </h3>
-                <p className="mt-2 text-sm text-muted-foreground">
-                  {project.description}
-                </p>
+                <h3 className="text-lg font-semibold text-foreground">{project.title}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{project.description}</p>
                 <div className="mt-4 flex flex-wrap gap-2">
                   {project.tags.map((tag) => (
                     <Badge key={tag} variant="secondary">

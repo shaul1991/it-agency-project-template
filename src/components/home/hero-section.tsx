@@ -20,8 +20,8 @@ export function HeroSection() {
             <span className="text-primary">성장시킵니다</span>
           </h1>
           <p className="mt-6 text-lg leading-8 text-muted-foreground sm:text-xl">
-            최신 기술 스택과 풍부한 경험으로 비즈니스의 디지털 전환을 이끕니다.
-            웹, 모바일, 클라우드 — 모든 영역에서 최적의 솔루션을 제공합니다.
+            최신 기술 스택과 풍부한 경험으로 비즈니스의 디지털 전환을 이끕니다. 웹, 모바일, 클라우드
+            — 모든 영역에서 최적의 솔루션을 제공합니다.
           </p>
           <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <Button asChild size="lg">

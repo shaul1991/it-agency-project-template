@@ -40,6 +40,7 @@ src/
 ## 코드 스타일
 
 ### TypeScript
+
 ```typescript
 // ✅ 좋음: 명시적 타입, named export
 export type UserProfile = {
@@ -53,6 +54,7 @@ export default function Component(props: any) {}
 ```
 
 ### React 컴포넌트
+
 ```typescript
 // ✅ 좋음: 함수형 컴포넌트, Props 타입 명시
 type ButtonProps = {
@@ -75,6 +77,7 @@ export function Button({ label, onClick, disabled = false }: ButtonProps) {
 ```
 
 ### 파일 및 변수 명명
+
 - **파일명**: `kebab-case.tsx` (예: `user-profile.tsx`)
 - **컴포넌트명**: `PascalCase` (예: `UserProfile`)
 - **변수/함수명**: `camelCase` (예: `getUserById`)

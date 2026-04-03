@@ -21,26 +21,22 @@ export const SERVICES: Service[] = [
   {
     icon: Globe,
     title: "웹 개발",
-    description:
-      "최신 기술 스택으로 빠르고 안정적인 웹 애플리케이션을 구축합니다.",
+    description: "최신 기술 스택으로 빠르고 안정적인 웹 애플리케이션을 구축합니다.",
   },
   {
     icon: Smartphone,
     title: "모바일 앱",
-    description:
-      "iOS와 Android를 아우르는 크로스 플랫폼 모바일 앱을 개발합니다.",
+    description: "iOS와 Android를 아우르는 크로스 플랫폼 모바일 앱을 개발합니다.",
   },
   {
     icon: Palette,
     title: "UI/UX 디자인",
-    description:
-      "사용자 중심의 직관적이고 아름다운 인터페이스를 설계합니다.",
+    description: "사용자 중심의 직관적이고 아름다운 인터페이스를 설계합니다.",
   },
   {
     icon: Settings,
     title: "기술 컨설팅",
-    description:
-      "비즈니스 목표에 맞는 최적의 기술 전략을 제안합니다.",
+    description: "비즈니스 목표에 맞는 최적의 기술 전략을 제안합니다.",
   },
 ];
 

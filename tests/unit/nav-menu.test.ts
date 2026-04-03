@@ -15,13 +15,7 @@ describe("NAV_ITEMS", () => {
 
   it("올바른 페이지 경로를 포함해야 한다", () => {
     const hrefs = NAV_ITEMS.map((item) => item.href);
-    expect(hrefs).toEqual([
-      "/",
-      "/services",
-      "/portfolio",
-      "/team",
-      "/contact",
-    ]);
+    expect(hrefs).toEqual(["/", "/services", "/portfolio", "/team", "/contact"]);
   });
 
   it("한글 라벨을 사용해야 한다", () => {

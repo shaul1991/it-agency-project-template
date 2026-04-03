@@ -26,9 +26,7 @@ describe("Footer 컴포넌트", () => {
 
   it("회사 소개 문구가 표시되어야 한다", () => {
     render(<Footer />);
-    expect(
-      screen.getByText(/혁신적인 기술 솔루션/)
-    ).toBeInTheDocument();
+    expect(screen.getByText(/혁신적인 기술 솔루션/)).toBeInTheDocument();
   });
 
   it("빠른 링크 섹션이 렌더링되어야 한다", () => {
@@ -45,9 +43,7 @@ describe("Footer 컴포넌트", () => {
   it("저작권 표시가 렌더링되어야 한다", () => {
     render(<Footer />);
     const year = new Date().getFullYear();
-    expect(
-      screen.getByText(`© ${year} Shaul. All rights reserved.`)
-    ).toBeInTheDocument();
+    expect(screen.getByText(`© ${year} Shaul. All rights reserved.`)).toBeInTheDocument();
   });
 
   it("SNS 링크가 렌더링되어야 한다", () => {

@@ -22,10 +22,7 @@ export function ServicesSection() {
           {SERVICES.map((service) => {
             const Icon = service.icon;
             return (
-              <Card
-                key={service.title}
-                className="transition-shadow hover:shadow-md"
-              >
+              <Card key={service.title} className="transition-shadow hover:shadow-md">
                 <CardHeader>
                   <div className="mb-2 flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10">
                     <Icon className="h-6 w-6 text-primary" />
@@ -33,9 +30,7 @@ export function ServicesSection() {
                   <CardTitle className="text-lg">{service.title}</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-sm text-muted-foreground">
-                    {service.description}
-                  </p>
+                  <p className="text-sm text-muted-foreground">{service.description}</p>
                 </CardContent>
               </Card>
             );

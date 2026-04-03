@@ -11,8 +11,7 @@ export const metadata: Metadata = {
     default: "Shaul | IT Tech Agency",
     template: "%s | Shaul",
   },
-  description:
-    "혁신적인 기술 솔루션으로 비즈니스 성장을 돕는 IT 테크 에이전시",
+  description: "혁신적인 기술 솔루션으로 비즈니스 성장을 돕는 IT 테크 에이전시",
 };
 
 export default function RootLayout({
