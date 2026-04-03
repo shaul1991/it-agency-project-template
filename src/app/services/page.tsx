@@ -23,8 +23,8 @@ export default function ServicesPage() {
               서비스
             </h1>
             <p className="mt-6 text-lg text-muted-foreground">
-              고객의 비즈니스 목표 달성을 위해 기획부터 배포까지, 전 과정을 함께합니다. 최신
-              기술과 검증된 방법론으로 최고의 결과물을 만들어냅니다.
+              고객의 비즈니스 목표 달성을 위해 기획부터 배포까지, 전 과정을 함께합니다. 최신 기술과
+              검증된 방법론으로 최고의 결과물을 만들어냅니다.
             </p>
           </div>
         </div>
