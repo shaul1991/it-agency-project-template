@@ -22,7 +22,7 @@ export function Footer() {
           {/* 빠른 링크 */}
           <div className="space-y-3">
             <h4 className="text-sm font-semibold text-foreground">빠른 링크</h4>
-            <nav className="flex flex-col gap-2">
+            <nav aria-label="빠른 링크" className="flex flex-col gap-2">
               {NAV_ITEMS.map((item) => (
                 <Link
                   key={item.href}

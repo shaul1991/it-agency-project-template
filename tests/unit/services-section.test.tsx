@@ -34,7 +34,7 @@ describe("ServicesSection 컴포넌트", () => {
 
   it("모든 서비스 보기 링크가 /services로 연결되어야 한다", () => {
     render(<ServicesSection />);
-    const link = screen.getByText("모든 서비스 보기").closest("a");
+    const link = screen.getByRole("link", { name: "모든 서비스 보기" });
     expect(link).toHaveAttribute("href", "/services");
   });
 });

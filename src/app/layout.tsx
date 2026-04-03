@@ -21,9 +21,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ko">
-      <body className={inter.className}>
+      <body className={`${inter.className} flex min-h-screen flex-col`}>
         <Header />
-        <main className="min-h-[calc(100vh-4rem)]">{children}</main>
+        <main className="flex-1">{children}</main>
         <Footer />
       </body>
     </html>
